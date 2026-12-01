@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css?family=Bitter:400,700');
+
+$ink: rgb(22, 34, 42);
+$blue: rgb(58, 96, 115);
+$max-width: 80em;
+
+* { box-sizing: border-box; }
+body { margin: 0; color: $ink; font-family: 'Bitter', Georgia, serif; }
+.main-wrapper { max-width: $max-width; margin: 2rem auto; }
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 12rem;
+  color: white;
+  background: linear-gradient(105deg, $blue, $ink);
+}
+.header h1 { font-size: 1.7rem; }
+.catalog { max-width: 39rem; margin: 0 auto; text-align: center; }
+.catalog h2 { margin: .35rem 0; font-size: 1.3rem; }
+.cart-count { margin: .25rem 0; color: $blue; font-size: .85rem; }
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2.5rem .75rem;
+}
+.product img { display: block; width: 100%; height: 8.5rem; object-fit: cover; }
+.product h3 { margin: .35rem 0 0; font-size: .8rem; }
+.product p { margin: .15rem 0; font-size: .65rem; font-style: italic; }
+.product button {
+  border: 1px solid $ink;
+  padding: .2rem .4rem;
+  background: white;
+  color: $ink;
+  font: inherit;
+  font-size: .65rem;
+  cursor: pointer;
+}
+.product button:hover,
+.product button:focus-visible { background: $ink; color: white; }
+@media (max-width: 40rem) {
+  .main-wrapper { margin: 0; }
+  .catalog { padding: 0 1rem; }
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
