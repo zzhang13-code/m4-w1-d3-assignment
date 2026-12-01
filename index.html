@@ -12,7 +12,7 @@
   <header class="header"><h1>Fresh Food To Go</h1></header>
   <main class="catalog">
     <h2>Selections</h2>
-    <p class="cart-count" v-if="cartCount > 0">Items in cart: {{ cartCount }}</p>
+    <p class="cart-count" v-if="cartCount > 0" aria-live="polite">Items in cart: {{ cartCount }}</p>
     <div class="product-grid">
       <article class="product" v-for="item in products">
         <img v-bind:src="item.image" v-bind:alt="item.name">
